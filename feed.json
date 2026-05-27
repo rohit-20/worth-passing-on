@@ -1,0 +1,27 @@
+{
+    "version": "https://jsonfeed.org/version/1",
+    "title": "Worth passing on",
+    "description": "",
+    "home_page_url": "https://rohit-20.github.io/worth-passing-on",
+    "feed_url": "https://rohit-20.github.io/worth-passing-on/feed.json",
+    "user_comment": "",
+    "author": {
+        "name": "Rohit"
+    },
+    "items": [
+        {
+            "id": "https://rohit-20.github.io/worth-passing-on/nij-man-mukur-sudhar.html",
+            "url": "https://rohit-20.github.io/worth-passing-on/nij-man-mukur-sudhar.html",
+            "title": "Nij man mukur sudhar ...",
+            "summary": "Shri guru charan saroj raj, nij man mukur sudhar. Varnau Raghuvar vimal yash, jo dayak fal char",
+            "content_html": "<p>Shri guru charan saroj raj, nij man mukur sudhar.</p>\n<p>Varnau Raghuvar vimal yash, jo dayak fal char</p>",
+            "author": {
+                "name": "Rohit"
+            },
+            "tags": [
+            ],
+            "date_published": "2026-05-27T16:11:34+01:00",
+            "date_modified": "2026-05-27T16:11:34+01:00"
+        }
+    ]
+}

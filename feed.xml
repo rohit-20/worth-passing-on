@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/">
+    <title>Worth passing on</title>
+    <link href="https://rohit-20.github.io/worth-passing-on/feed.xml" rel="self" />
+    <link href="https://rohit-20.github.io/worth-passing-on" />
+    <updated>2026-05-27T16:11:34+01:00</updated>
+    <author>
+        <name>Rohit</name>
+    </author>
+    <id>https://rohit-20.github.io/worth-passing-on</id>
+
+    <entry>
+        <title>Nij man mukur sudhar ...</title>
+        <author>
+            <name>Rohit</name>
+        </author>
+        <link href="https://rohit-20.github.io/worth-passing-on/nij-man-mukur-sudhar.html"/>
+        <id>https://rohit-20.github.io/worth-passing-on/nij-man-mukur-sudhar.html</id>
+
+        <updated>2026-05-27T16:11:34+01:00</updated>
+            <summary type="html">
+                <![CDATA[
+                    Shri guru charan saroj raj, nij man mukur sudhar. Varnau Raghuvar vimal yash, jo dayak fal char
+                ]]>
+            </summary>
+        <content type="html">
+            <![CDATA[
+                <p>Shri guru charan saroj raj, nij man mukur sudhar.</p>
+<p>Varnau Raghuvar vimal yash, jo dayak fal char</p>
+            ]]>
+        </content>
+    </entry>
+</feed>

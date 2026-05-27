@@ -1,0 +1,3 @@
+User-agent: *
+Disallow:
+Sitemap: https://rohit-20.github.io/worth-passing-on/sitemap.xml
